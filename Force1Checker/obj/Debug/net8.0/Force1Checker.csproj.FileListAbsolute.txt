@@ -1,0 +1,14 @@
+C:\Force1FullSolution\Force1Checker\bin\Debug\net8.0\Force1Checker.exe
+C:\Force1FullSolution\Force1Checker\bin\Debug\net8.0\Force1Checker.deps.json
+C:\Force1FullSolution\Force1Checker\bin\Debug\net8.0\Force1Checker.runtimeconfig.json
+C:\Force1FullSolution\Force1Checker\bin\Debug\net8.0\Force1Checker.dll
+C:\Force1FullSolution\Force1Checker\bin\Debug\net8.0\Force1Checker.pdb
+C:\Force1FullSolution\Force1Checker\obj\Debug\net8.0\Force1Checker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Force1FullSolution\Force1Checker\obj\Debug\net8.0\Force1Checker.AssemblyInfoInputs.cache
+C:\Force1FullSolution\Force1Checker\obj\Debug\net8.0\Force1Checker.AssemblyInfo.cs
+C:\Force1FullSolution\Force1Checker\obj\Debug\net8.0\Force1Checker.csproj.CoreCompileInputs.cache
+C:\Force1FullSolution\Force1Checker\obj\Debug\net8.0\Force1Checker.dll
+C:\Force1FullSolution\Force1Checker\obj\Debug\net8.0\refint\Force1Checker.dll
+C:\Force1FullSolution\Force1Checker\obj\Debug\net8.0\Force1Checker.pdb
+C:\Force1FullSolution\Force1Checker\obj\Debug\net8.0\Force1Checker.genruntimeconfig.cache
+C:\Force1FullSolution\Force1Checker\obj\Debug\net8.0\ref\Force1Checker.dll
